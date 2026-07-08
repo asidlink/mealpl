@@ -1,0 +1,37 @@
+# Dependencies
+mealpl-app/node_modules/
+
+# Build output
+mealpl-app/dist/
+mealpl-app/android/app/build/
+mealpl-app/android/build/
+mealpl-app/android/capacitor-cordova-android-plugins/build/
+mealpl-app/android/capacitor-*/build/
+
+# APK (binary, not source)
+APK/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Temp files
+TEMP/
+
+# Gradle
+mealpl-app/android/.gradle/
+mealpl-app/android/local.properties
+
+# Capacitor
+mealpl-app/android/capacitor.settings.gradle
+
+# Logs
+*.log

@@ -1,0 +1,7 @@
+{
+  "name": "mealpl-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
